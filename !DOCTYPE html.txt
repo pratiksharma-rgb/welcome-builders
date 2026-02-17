@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Builders</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #f0f4ff, #d9e8ff);
+    }
+
+    /* Make the link look like a big button */
+    .btn {
+      font-size: 3rem;
+      color: #1a3d7c;
+      background: white;
+      padding: 20px 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Clickable button that opens Instagram -->
+  <a class="btn" href="https://www.instagram.com/builders.mu/" target="_blank">
+    Welcome Builders
+  </a>
+
+</body>
+</html>
